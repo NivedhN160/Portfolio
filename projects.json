@@ -1,16 +1,7 @@
 {
-  "generated_at": "2026-12-18T02:49:16.730064+00:00",
-  "featured": "Kairos",
+  "generated_at": "2026-12-19T02:46:19.253931+00:00",
+  "featured": "AI-Fluency-Capstone",
   "projects": [
-    {
-      "name": "Kairos",
-      "description": "",
-      "url": "https://github.com/NivedhN160/Kairos",
-      "language": "Python",
-      "score": 100,
-      "last_updated": "2026-11-18T17:07:24Z",
-      "homepage": ""
-    },
     {
       "name": "AI-Fluency-Capstone",
       "description": "CodePulse \u2014 MCP-powered DevOps audit agent that checks secret isolation, runs test suites, inspects scraper politeness, and writes Markdown audit reports.",
@@ -45,6 +36,15 @@
       "language": "Python",
       "score": 90,
       "last_updated": "2026-08-28T14:52:45Z",
+      "homepage": ""
+    },
+    {
+      "name": "Kairos",
+      "description": "",
+      "url": "https://github.com/NivedhN160/Kairos",
+      "language": "Python",
+      "score": 90,
+      "last_updated": "2026-11-18T17:07:24Z",
       "homepage": ""
     },
     {
@@ -413,7 +413,7 @@
       "url": "https://github.com/NivedhN160/Portfolio",
       "language": "JavaScript",
       "score": 0,
-      "last_updated": "2026-12-17T03:35:04Z",
+      "last_updated": "2026-12-18T02:49:17Z",
       "homepage": ""
     },
     {
